@@ -1,4 +1,4 @@
-# XOR-of-PRF session-key combiners off the diagonal
+# Reflection attacks on XOR-of-PRF session-key combiners
 
 Artifact for the paper "A Convention Doing Cryptographic Work: XOR-of-PRF
 Session-Key Combiners off the Diagonal" by Bhabani Sankar Das
