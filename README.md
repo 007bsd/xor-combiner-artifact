@@ -1,7 +1,7 @@
 # Reflection attacks on XOR-of-PRF session-key combiners
 
-Artifact for the paper "A Convention Doing Cryptographic Work: XOR-of-PRF
-Session-Key Combiners off the Diagonal" by Bhabani Sankar Das
+Artifact for the paper "Reflection Attacks on XOR-of-PRF Session-Key
+Combiners in Key Exchange" by Bhabani Sankar Das
 (Cryptology ePrint Archive, Paper 2026/XXXX).
 
 Many key-exchange protocols derive the session key as an XOR of one PRF
