@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper."
+title: "Artifact: XOR-of-PRF session-key combiners off the diagonal"
+authors:
+  - family-names: Das
+    given-names: Bhabani Sankar
+    orcid: "https://orcid.org/0009-0006-1095-4395"
+preferred-citation:
+  type: article
+  title: "A Convention Doing Cryptographic Work: XOR-of-PRF Session-Key Combiners off the Diagonal"
+  authors:
+    - family-names: Das
+      given-names: Bhabani Sankar
+      orcid: "https://orcid.org/0009-0006-1095-4395"
+  journal: "Cryptology ePrint Archive"
+  year: 2026
+  notes: "Paper 2026/XXXX"
