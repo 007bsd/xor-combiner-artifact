@@ -1,7 +1,15 @@
-# Expected output (first 8 bytes of each key)
+# Expected output
 
-Table 3 of the paper. GCC 13.3, x86-64, ngcc-harness at
-`6dc67354de07ea9ae22dbbc641d95233f2b77faa`.
+Table 4 of the paper (Appendix A). First 8 bytes of each session key.
+Recorded with GCC 13.3 on x86-64 Ubuntu 24.04, ngcc-harness at
+`6dc67354de07ea9ae22dbbc641d95233f2b77faa`; the full run takes about
+10 seconds. The runs are deterministic, so the same values should appear
+on any platform.
+
+- **Self** rows: the victim talks to itself, the attacker reflects its
+  ciphertext, and its prediction equals the session key (`match=1`).
+- **Control** rows: the same reflection against a different peer; the
+  prediction fails (`match=0`).
 
 | Level | Seed | Peer | Victim SK | Adversary prediction | Match |
 |---|---|---|---|---|---|

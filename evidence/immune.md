@@ -1,6 +1,9 @@
 # Checked and found immune
 
-Appendix B of the paper. Every entry was read in full text.
+Appendix B of the paper (grouped by reason in Table 2). Every entry was
+read in full text. The reason column says why the cancellation cannot
+happen: usually the session key is a hash or KDF over all the component
+keys, or the XORed terms come from keys an adversary cannot make equal.
 
 | # | Entry and source | Reason |
 |---|---|---|

@@ -1,4 +1,6 @@
-# Methodology
+# Method
+
+Section 6 of the paper.
 
 Every construction was read in full text. Formulas and model clauses are
 quoted with the page number of the copy used (PDF page for ePrint copies,
