@@ -66,14 +66,23 @@ the submission's own pseudoXOF; see the comment at the top of
 README.md               start here
 evidence/               what was read: one card per instance, the immune list, the method
 reproduce/triq/         what can be run: refl.c, build.sh, EXPECTED.md
-CITATION.cff            how to cite
 LICENSE                 MIT for code, CC BY 4.0 for data and text
 ```
 
-## Cite
+## Citation
 
-Use the paper; [CITATION.cff](CITATION.cff) has the entry, and GitHub's
-"Cite this repository" button exports it.
+The full write-up is published as
+[Cryptology ePrint Archive, Paper 2026/XXXX](https://eprint.iacr.org/2026/XXXX).
+
+```bibtex
+@misc{cryptoeprint:2026/XXXX,
+      author = {Bhabani Sankar Das},
+      title = {Reflection Attacks on {XOR}-of-{PRF} Session-Key Combiners in Key Exchange},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/XXXX},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/XXXX}
+}
+```
 
 ## AI disclosure
 
