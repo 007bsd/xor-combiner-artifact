@@ -1,7 +1,7 @@
 # Reflection attacks on XOR-of-PRF session-key combiners
 
-Artifact for the paper "Reflection Attacks on XOR-of-PRF Session-Key
-Combiners in Key Exchange" by Bhabani Sankar Das
+Artifact for the paper "Reflection Breaks Proved Key Exchange Protocols:
+XOR-of-PRF Session-Key Combiners on the Diagonal" by Bhabani Sankar Das
 (Cryptology ePrint Archive, Paper 2026/XXXX).
 
 **In one paragraph.** Many key-exchange protocols derive the session key
@@ -77,7 +77,7 @@ The full write-up is published as
 ```bibtex
 @misc{cryptoeprint:2026/XXXX,
       author = {Bhabani Sankar Das},
-      title = {Reflection Attacks on {XOR}-of-{PRF} Session-Key Combiners in Key Exchange},
+      title = {Reflection Breaks Proved Key Exchange Protocols: {XOR}-of-{PRF} Session-Key Combiners on the Diagonal},
       howpublished = {Cryptology {ePrint} Archive, Paper 2026/XXXX},
       year = {2026},
       url = {https://eprint.iacr.org/2026/XXXX}
