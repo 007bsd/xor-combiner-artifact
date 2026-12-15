@@ -72,7 +72,9 @@ Contents
 - **Attack:** reflected self-session; SK = G_{KDF(s,K_T)}(ST).
 - **Result:** predicted in 8 of 8 self-sessions, 0 of 8 controls.
   Reproduce it: [reproduce/triq](../reproduce/triq/).
-- **Status:** model unstated; accepted on ngcc.dev as kex-09-6.
+- **Status:** model unstated; reported as
+  [ngcc-harness#78](https://github.com/ngcc-dev/ngcc-harness/issues/78),
+  accepted on ngcc.dev as [kex-09-6](https://ngcc.dev/reports/kex-09.html).
 
 ### T2 Fujioka, Suzuki, Xagawa, Yoneyama, PKC 2012, GC and ID-GC
 

@@ -32,7 +32,9 @@ model clauses, with page numbers.
 | [43 entries](evidence/immune.md) | constructions, code bases and standards | | immune | read list, paper Sec. 4 |
 
 No deployed code or standard was found to be affected. The TriQ-KEX result
-was reported on the ngcc.dev tracker and accepted as kex-09-6.
+was reported on the ngcc.dev tracker as
+[ngcc-harness#78](https://github.com/ngcc-dev/ngcc-harness/issues/78) and
+accepted as [kex-09-6](https://ngcc.dev/reports/kex-09.html).
 
 ## Reproduce the TriQ-KEX result (about 10 seconds)
 
