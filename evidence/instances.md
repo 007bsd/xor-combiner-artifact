@@ -74,7 +74,7 @@ Contents
   Reproduce it: [reproduce/triq](../reproduce/triq/).
 - **Status:** model unstated; reported as
   [ngcc-harness#78](https://github.com/ngcc-dev/ngcc-harness/issues/78),
-  accepted on ngcc.dev as [kex-09-6](https://ngcc.dev/reports/kex-09.html).
+  accepted on ngcc.dev as [kex-09-6](https://ngcc.dev/reports/kex-09.html#kex-09-6-a-reflected-initiator-ciphertext-cancels-two-session-key-terms-when-the-peer-key-is-the-initiators-own).
 
 ### T2 Fujioka, Suzuki, Xagawa, Yoneyama, PKC 2012, GC and ID-GC
 

@@ -34,7 +34,7 @@ model clauses, with page numbers.
 No deployed code or standard was found to be affected. The TriQ-KEX result
 was reported on the ngcc.dev tracker as
 [ngcc-harness#78](https://github.com/ngcc-dev/ngcc-harness/issues/78) and
-accepted as [kex-09-6](https://ngcc.dev/reports/kex-09.html).
+accepted as [kex-09-6](https://ngcc.dev/reports/kex-09.html#kex-09-6-a-reflected-initiator-ciphertext-cancels-two-session-key-terms-when-the-peer-key-is-the-initiators-own).
 
 ## What the attacker sees
 
