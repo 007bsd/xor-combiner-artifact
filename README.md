@@ -36,6 +36,20 @@ was reported on the ngcc.dev tracker as
 [ngcc-harness#78](https://github.com/ngcc-dev/ngcc-harness/issues/78) and
 accepted as [kex-09-6](https://ngcc.dev/reports/kex-09.html).
 
+## What the attacker sees
+
+The whole adversary is one function, `predict()` in
+[reproduce/triq/refl.c](reproduce/triq/refl.c). Its argument list is the
+proof of the claim: the two public keys, the ciphertexts on the wire, the
+victim's ephemeral public key, and K_T, the key the adversary encapsulated
+itself. Nothing secret of the victim's goes in. The program computes the
+victim's session key separately and only compares the two afterwards,
+which is the `match` column.
+
+Nothing of TriQ-KEX is copied here: `build.sh` fetches the submission from
+ngcc-harness at a pinned commit. The material analysed is public: the
+papers, and the round-1 submissions NGCC published for public analysis.
+
 ## Reproduce the TriQ-KEX result (about 10 seconds)
 
 Needs a C compiler (tested: GCC 13.3, x86-64, Ubuntu 24.04). From the
