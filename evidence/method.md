@@ -27,6 +27,12 @@ model excludes, a partial cancellation (the key stays secret), or immune.
 No source found describes the cancellation attack on any of the
 constructions listed as instances.
 
+## Partly checked sources
+
+The book by Boyd, Mathuria and Stebila (2nd ed., 2020) is cited in the
+paper for its general treatment of reflection as an adversary capability
+(Chapter 1). The rest of the book was not searched for the cancellation.
+
 ## Unchecked sources
 
 Yoneyama (Pairing 2010; ICISC 2011; IEICE E96-A 2013); Fujioka, Suzuki and
@@ -35,7 +41,7 @@ Ustaoglu (Pairing 2010); further papers in the FSXY line (Suzuki and
 Yoneyama, CANS 2014; Yoneyama, IWSEC 2012 and INDOCRYPT 2013; Fujioka's
 multiple-key-generator AKEs; the hierarchical and revocable hierarchical
 ID-AKEs of Ishibashi and Yoneyama and of Okano et al.); Steinwandt and
-Suarez Corona (AAECC 2014); the book by Boyd, Mathuria and Stebila; the
+Suarez Corona (AAECC 2014); the
 journal versions of BCNP08 (IJACT 2009) and FSXY12 (DCC 2015); the thesis
 and any journal version behind Alawatugoda 2016; ePrint 2018/114; about 35
 further citing papers; an authenticated GitHub code search. Any of them may
