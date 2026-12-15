@@ -86,10 +86,10 @@ The full write-up is published as
 
 ## AI disclosure
 
-The write-up was prepared with AI writing assistance (Anthropic's Claude),
-which was also used to run the literature and code searches under the
-author's direction. The analysis, the attacks, the reproduction, and all
-results and claims are the author's own and were verified by the author.
+This work was carried out with AI assistance (Anthropic's Claude) under
+the author's direction: literature and code searches, analysis of the
+constructions, the reproduction code, and drafting of the text. The author
+reviewed the results and takes responsibility for all claims.
 
 ## License
 
