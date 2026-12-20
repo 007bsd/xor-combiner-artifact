@@ -33,10 +33,46 @@ model clauses, with page numbers.
 | [P1-P4](evidence/instances.md#partial-cancellation) | Yoneyama 2016 and 2013, Bergsma et al. 2015, Fathirad and Devlin 2015 | varies | partial: the key stays secret | read table, paper Sec. 3.7 |
 | [43 entries](evidence/immune.md) | constructions, code bases and standards | | immune | read list, paper Sec. 4 |
 
-No deployed code or standard was found to be affected. The TriQ-KEX result
-was reported on the ngcc.dev tracker (severity High) as
+No deployed code or standard was found to be affected. For the TriQ-KEX
+report and the authors' confirmation, see [Disclosure](#disclosure).
+
+## The fix
+
+Give every term its own label: compute term i as G(<x, i>, K_i) with an
+injective encoding of the transcript x and the index i, so that equal keys
+meet different PRF inputs and cannot cancel. Proposition 1 of the paper
+bounds the advantage of any adversary against this labelled combiner, in
+the security-on-the-diagonal game, by twice the PRF advantage, with at most
+n(q+1) PRF queries. The proposition covers the combiner only: a
+key-exchange proof must still show that the challenge transcript is fresh.
+
+## About TriQ-KEX
+
+TriQ-KEX (Luo, Guan, Zhao, Wang, Hou and Yu) is candidate kex-09 in round 1
+of China's Next Generation Commercial Cryptographic (NGCC) algorithms
+program, a new public competition for commercial cryptographic algorithms.
+It instantiates the FSXY12 construction with the submitters' code-based
+TriQ-KEM, and its specification derives the session key as
+SK = G_K'A(ST) xor G_K'B(ST) xor G_K'T(ST) (Sec. III-G, p. 8). The
+reference code computes the three terms with one label and one transcript.
+The specification defines U_A and U_B as role labels and neither excludes
+nor rejects a peer key equal to the caller's own, so a reflected
+self-session makes K'A = K'B. The round-1 submissions are public in
+[ngcc-dev/ngcc-harness](https://github.com/ngcc-dev/ngcc-harness), and
+public analysis of them is recorded on [ngcc.dev](https://ngcc.dev/),
+including an earlier finding on the same role labels, kex-09-3 (a copied-key
+unknown-key-share).
+
+## Disclosure
+
+The TriQ-KEX result was reported on the ngcc.dev tracker as
 [ngcc-harness#78](https://github.com/ngcc-dev/ngcc-harness/issues/78) and
-accepted as [kex-09-6](https://ngcc.dev/reports/kex-09.html#kex-09-6-a-reflected-initiator-ciphertext-cancels-two-session-key-terms-when-the-peer-key-is-the-initiators-own).
+accepted as [kex-09-6](https://ngcc.dev/reports/kex-09.html#kex-09-6-a-reflected-initiator-ciphertext-cancels-two-session-key-terms-when-the-peer-key-is-the-initiators-own)
+with severity High. The authors of Wariki et al.
+(IEICE 2026) were informed by email on 6 December 2026; on 10 December
+2026 they confirmed that the observation on their generic construction is
+correct, and they are arranging a correction with the IEICE editorial
+office.
 
 ## What the attacker sees
 
