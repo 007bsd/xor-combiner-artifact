@@ -36,15 +36,25 @@ model clauses, with page numbers.
 No deployed code or standard was found to be affected. For the TriQ-KEX
 report and the authors' confirmation, see [Disclosure](#disclosure).
 
-## The fix
+## Countermeasures
 
-Give every term its own label: compute term i as G(<x, i>, K_i) with an
-injective encoding of the transcript x and the index i, so that equal keys
-meet different PRF inputs and cannot cancel. Proposition 1 of the paper
-bounds the advantage of any adversary against this labelled combiner, in
-the security-on-the-diagonal game, by twice the PRF advantage, with at most
-n(q+1) PRF queries. The proposition covers the combiner only: a
-key-exchange proof must still show that the challenge transcript is fresh.
+The paper does not prescribe one fix. Section 2 and the Discussion name
+these routes:
+
+- **A label per term**, G(<x, i>, K_i) with an injective encoding of the
+  transcript x and the index i. Proposition 1 proves this combiner secure
+  on the diagonal from PRF security alone.
+- **One hash over all keys and the transcript**, SK = H(K_1, ..., K_n, x),
+  secure on the diagonal when H is modelled as a random oracle. The
+  direct construction of Wariki et al. and most entries in the
+  [immune list](evidence/immune.md) do this.
+- **One extra term the adversary can neither learn nor cancel**, as in
+  Yoneyama's four-term variant (P1).
+
+Rejecting a ciphertext equal to one's own outgoing ciphertext is narrower:
+it blocks only the reflected self-session. With any of them, a key-exchange proof
+still has to show that the challenge transcript is fresh. The paper does
+not re-prove the affected constructions with any of these fixes.
 
 ## About TriQ-KEX
 
