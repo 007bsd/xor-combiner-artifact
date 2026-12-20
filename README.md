@@ -33,8 +33,10 @@ model clauses, with page numbers.
 | [P1-P4](evidence/instances.md#partial-cancellation) | Yoneyama 2016 and 2013, Bergsma et al. 2015, Fathirad and Devlin 2015 | varies | partial: the key stays secret | read table, paper Sec. 3.7 |
 | [43 entries](evidence/immune.md) | constructions, code bases and standards | | immune | read list, paper Sec. 4 |
 
-No deployed code or standard was found to be affected. For the TriQ-KEX
-report and the authors' confirmation, see [Disclosure](#disclosure).
+None of the 43 further entries we checked (published constructions, public
+code bases and standards) is affected; the search method is in
+[evidence/method.md](evidence/method.md). For the TriQ-KEX report and the
+authors' confirmation, see [Disclosure](#disclosure).
 
 ## Countermeasures
 
