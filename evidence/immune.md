@@ -1,4 +1,4 @@
-# Checked and found immune
+# Entries checked and found immune
 
 Appendix B of the paper (grouped by reason in Table 2). Every entry was
 read in full text. The reason column says why the cancellation cannot

@@ -1,38 +1,40 @@
-# Reflection attacks on XOR-of-PRF session-key combiners
+# When Two Keys Become One: Reflection Attacks on XOR-Combined Key Exchange
 
-Artifact for the paper "Reflection Breaks Proved Key Exchange Protocols:
-XOR-of-PRF Session-Key Combiners on the Diagonal" by Bhabani Sankar Das
-(Cryptology ePrint Archive, Paper 2026/XXXX).
+Code and evidence for the paper by Bhabani Sankar Das,
+[Cryptology ePrint Archive, Paper 2026/3394](https://eprint.iacr.org/2026/3394).
 
 **In one paragraph.** Many key-exchange protocols derive the session key
 as an XOR of one PRF evaluated on the transcript under each component key,
 `SK = F(K1, x) xor F(K2, x) [xor ...]`. The security arguments need the
 component keys to be independent, and the original models get that from a
-convention: a party never runs a session with itself. If an adversary can
+convention: a party never runs a session with itself or receives its own
+message as another party's. If an adversary can
 make two component keys equal, for example by reflecting a party's own
 ciphertext back to it, the two terms cancel and the session key collapses
-to a value the adversary knows. The paper finds this in published
-constructions, reproduces it on one reference implementation, and proves
-that a distinct label per term prevents it.
+to a value the adversary knows. The paper breaks three published key
+exchange protocols with security proofs inside their own security models,
+reproduces the attack on the TriQ-KEX reference code, defines the missing
+property, security on the diagonal, and proves that a label per term
+achieves it.
 
 ## Results at a glance
 
 Each ID links to its evidence card: the quoted formula, the attack and the
 model clauses, with page numbers.
 
-| ID | Construction | Inside the authors' model? | Result | How to check |
+| ID | Construction | Trigger in model | Result | How to check |
 |---|---|---|---|---|
-| [W1](evidence/instances.md#w1-wariki-et-al-ieice-2026-revocable-id-ake-pi_gc) | Wariki et al., IEICE 2026, revocable ID-AKE | yes | key computable by the adversary | read card, paper Sec. 3.1 |
+| [W1](evidence/instances.md#w1-wariki-et-al-ieice-2026-revocable-id-ake-pi_gc) | Wariki et al., IEICE 2026, revocable ID-AKE | yes | key computable by the adversary; attack confirmed by the authors | read card, paper Sec. 3.1 |
 | [W2](evidence/instances.md#w2-gorantla-boyd-gonzalez-nieto-acisp-2010-ab-ake-gbn10) | Gorantla, Boyd, Gonzalez Nieto, ACISP 2010 | yes | key = 0 | read card, paper Sec. 3.2 |
 | [W3](evidence/instances.md#w3-alawatugoda-eprint-2016032-leakage-resilient-ake-pi_1) | Alawatugoda, ePrint 2016/032 | yes | key = 0 | read card, paper Sec. 3.3 |
-| [T1](evidence/instances.md#t1-triq-kex-ngcc-kex-09-reference-code) | TriQ-KEX, NGCC kex-09 (reference code) | model unstated | key predicted in 8 of 8 runs | **run it**, see below |
+| [T1](evidence/instances.md#t1-triq-kex-ngcc-kex-09-reference-code) | TriQ-KEX, NGCC kex-09 (reference code) | unstated | key predicted in 8 of 8 runs | **run it**, see below |
 | [T2](evidence/instances.md#t2-fujioka-suzuki-xagawa-yoneyama-pkc-2012-gc-and-id-gc) | FSXY12 generic construction and ID-GC | text admits, proof excludes | key computable | read card, paper Sec. 3.5 |
-| [X1-X3](evidence/instances.md#full-cancellation-excluded-by-the-model) | BCNP08, GBNM09, Lippold and Gonzalez Nieto | no (excluded by the model) | not a break | read cards, paper Sec. 3.6 |
-| [P1-P4](evidence/instances.md#partial-cancellation-the-key-stays-secret) | Yoneyama 2016 and 2013, Bergsma et al. 2015, Fathirad and Devlin 2015 | varies | partial: the key stays secret | read table, paper Sec. 3.7 |
+| [X1-X3](evidence/instances.md#constructions-that-exclude-the-trigger) | BCNP08, GBNM09, Lippold and Gonzalez Nieto | no | not a break | read cards, paper Sec. 3.6 |
+| [P1-P4](evidence/instances.md#partial-cancellation) | Yoneyama 2016 and 2013, Bergsma et al. 2015, Fathirad and Devlin 2015 | varies | partial: the key stays secret | read table, paper Sec. 3.7 |
 | [43 entries](evidence/immune.md) | constructions, code bases and standards | | immune | read list, paper Sec. 4 |
 
 No deployed code or standard was found to be affected. The TriQ-KEX result
-was reported on the ngcc.dev tracker as
+was reported on the ngcc.dev tracker (severity High) as
 [ngcc-harness#78](https://github.com/ngcc-dev/ngcc-harness/issues/78) and
 accepted as [kex-09-6](https://ngcc.dev/reports/kex-09.html#kex-09-6-a-reflected-initiator-ciphertext-cancels-two-session-key-terms-when-the-peer-key-is-the-initiators-own).
 
@@ -88,15 +90,15 @@ LICENSE                 MIT for code, CC BY 4.0 for data and text
 ## Citation
 
 The full write-up is published as
-[Cryptology ePrint Archive, Paper 2026/XXXX](https://eprint.iacr.org/2026/XXXX).
+[Cryptology ePrint Archive, Paper 2026/3394](https://eprint.iacr.org/2026/3394).
 
 ```bibtex
-@misc{cryptoeprint:2026/XXXX,
+@misc{cryptoeprint:2026/3394,
       author = {Bhabani Sankar Das},
-      title = {Reflection Breaks Proved Key Exchange Protocols: {XOR}-of-{PRF} Session-Key Combiners on the Diagonal},
-      howpublished = {Cryptology {ePrint} Archive, Paper 2026/XXXX},
+      title = {When Two Keys Become One: Reflection Attacks on {XOR}-Combined Key Exchange},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/3394},
       year = {2026},
-      url = {https://eprint.iacr.org/2026/XXXX}
+      url = {https://eprint.iacr.org/2026/3394}
 }
 ```
 

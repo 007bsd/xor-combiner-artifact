@@ -1,4 +1,4 @@
-# Method
+# Method and limitations
 
 Section 6 of the paper.
 
@@ -14,7 +14,7 @@ keys can make two of those keys equal. Each item is classified as a full
 cancellation inside the authors' model, a full cancellation that the
 model excludes, a partial cancellation (the key stays secret), or immune.
 
-## Search channels
+## Search
 
 - Citations of BCNP08, FSXY12, GBN10, GBNM09, Wariki et al. 2026 and
   Yoneyama 2016 through OpenAlex and Semantic Scholar.
